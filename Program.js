@@ -4,6 +4,8 @@ var c=a+b;
 console.log("Add="=c)
 
 
-var num1=90;
-var num2=78;
-var num3=num1-num2;
+
+var x=90;
+var y=78;
+var z=x+y;
+
